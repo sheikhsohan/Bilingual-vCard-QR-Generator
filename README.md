@@ -1,7 +1,6 @@
 <div align="center">
 
 # 📇 Bilingual vCard QR Generator
-### দ্বিভাষিক ভিকার্ড কিউআর জেনারেটর
 
 A modern, responsive **Bangla & English** digital contact card generator built with **React**, **Vite**, and **Tailwind CSS**, featuring true **UTF-8 Byte-mode QR encoding** for seamless smartphone contact scanning.
 
