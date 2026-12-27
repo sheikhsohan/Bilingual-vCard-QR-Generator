@@ -9,7 +9,7 @@ A modern, responsive **Bangla & English** digital contact card generator built w
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![vCard 3.0](https://img.shields.io/badge/vCard-3.0_UTF--8-0D9488?style=for-the-badge)](#)
 
-[Live Demo](https://your-vercel-app-url.vercel.app) · [Report Bug](https://github.com/YOUR_USERNAME/bilingual-vcard-qr/issues) · [Portfolio](https://hadiuzzamansohan.pages.dev/)
+[Live Demo](https://bilingual-v-card-qr-generator.vercel.app/) · [Report Bug](https://github.com/YOUR_USERNAME/bilingual-vcard-qr/issues) · [Portfolio](https://hadiuzzamansohan.pages.dev/)
 
 </div>
 
